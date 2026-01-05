@@ -10,7 +10,8 @@ import CardSelect from "./components/CardSelect";
 
 function App() {
   const { step, setStep } = useAppContext();
-
+  console.log(step)
+  
   return (
     <Box
       sx={{
