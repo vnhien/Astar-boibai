@@ -32,6 +32,9 @@ type Props = {
   flip?: boolean;
 };
 export default function Card({ src }: Props) {
+  console.log(
+    'This is a card'
+  )
   return (
     <Box
       sx={{
